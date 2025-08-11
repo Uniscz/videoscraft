@@ -12,7 +12,7 @@ export function AdminPage() {
   // Defina aqui o e‑mail do administrador. Somente esse usuário poderá acessar
   // o painel para subir aulas. O mesmo valor deve ser configurado na política
   // RLS de INSERT da tabela `lessons`. Substitua por seu e‑mail real.
-  const ADMIN_EMAIL = "admin@example.com";
+  const ADMIN_EMAIL = "kildsnj@gmail.com";
 
   const [allowed, setAllowed] = useState<boolean>(false);
   const [loading, setLoading] = useState<boolean>(true);
